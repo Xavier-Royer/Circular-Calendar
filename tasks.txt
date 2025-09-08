@@ -1,0 +1,20 @@
+Berry Picking,1.5,05/01/2025,08/15/2025,1/X per Year,99999999,Garden,,Hours/Day
+Pruning,4,12/01/2024,02/28/2025,1/X per Year,99999999,Garden,,Hours/Week
+Plant Bulbs,0.1,11/01/2024,12/31/2024,1/X per Year,99999999,Garden,,Hours/Week
+Burn Piles,2.5,01/01/2025,04/15/2025,1/X per Year,99999999,Forest Care,Clear the burn piles from previous year's cutting,Hours/Week
+Broadcast Burn,2.5,01/01/2025,04/01/2025,1/X per Year,99999999,Forest Care,,Hours/Week
+Thunderhill Prep,8,04/01/2025,05/28/2025,1/X per Year,99999999,Automotive Hobby,,Hours/Week
+Buttonwillow Prep,8,08/01/2025,09/30/2025,1/X per Year,99999999,Automotive Hobby,,Hours/Week
+Peach Harvest,2,07/15/2025,08/31/2025,1/X per Year,99999999,Garden,,Hours/Week
+Apple Harvest,2,10/01/2025,10/30/2025,1/X per Year,99999999,Garden,,Hours/Week
+Trail Clearing,1,03/01/2025,05/01/2025,1/X per Year,99999999,Forest Care,,Hours/Week
+Snowball Rally Prep,6,04/01/2025,04/15/2025,1/X per Year,99999999,Automotive Hobby,,Hours/Week
+fortnite,1,04/20/2024,04/22/2024,6/X Per Month,2030,Travel,i like to play fortnei,Hours/Day
+France/Italy,0,05/17/2025,06/04/2025,1/X per Year,99999999,Travel,,Vacation
+Snowball Rally,0,04/25/2025,04/27/2025,1/X per Year,99999999,Automotive Hobby,,Vacation
+Houseboat,0,07/25/2025,08/01/2025,1/X per Year,99999999,Travel,,Vacation
+New Zealand,0,08/07/2025,09/08/2025,1/X per Year,99999999,Travel,,Vacation
+SCCA Thunderhill,0,09/13/2025,09/14/2025,1/X per Year,99999999,Travel,,Vacation
+Lemons Thunderhill,0,09/25/2025,09/28/2025,1/X per Year,99999999,Travel,,Vacation
+Yosemite Fall Colors,0,10/24/2025,10/26/2025,1/X per Year,99999999,Travel,,Vacation
+Florida Thanksgiving,0,11/21/2025,11/28/2025,1/X per Year,99999999,Travel,,Vacation

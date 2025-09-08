@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dvb741eqkja04"]
+
+[node name="Task1" type="HBoxContainer"]
+size_flags_horizontal = 0
+
+[node name="Label1" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "      - task1 "
+
+[node name="Edit1" type="Button" parent="."]
+layout_mode = 2
+text = "Edit"
